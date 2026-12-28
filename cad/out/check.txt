@@ -1,0 +1,19 @@
+0 parts drawn, 0 s
+static    1728 pairs, clear
+screws    6875 pairs, clear
+ladder  356420 pairs, clear
+rise     26781 pairs, clear
+peel     20844 pairs, clear
+out      18532 pairs, clear
+feed     44138 pairs, clear
+lay       1017 pairs, clear
+row       9973 pairs, clear
+feet      1530 pairs, clear
+wait    108274 pairs, clear
+stop      5772 pairs, clear
+click      828 pairs, clear
+foot up by 55 deg: lowest point 6.4, strip top 5.0
+the ladder meets its stop [3.1, 3.1] mm beyond its place
+from "park" letting go to "in" clicking: 50.8 mm (config.json, "reach")
+switches click so far before the goal: in 2.5, park 2.5, out 2.5 mm
+unexpected clashes: 0  (37 s)

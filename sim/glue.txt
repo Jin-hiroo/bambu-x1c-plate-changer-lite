@@ -1,0 +1,14 @@
+epoxy            strip 45 C: bends with  593 Nmm, the magnets hold  177 Nmm: NOT FLAT; without magnets the ends would rise by 3.5 mm
+epoxy            strip 60 C: bends with  949 Nmm, the magnets hold  177 Nmm: NOT FLAT; without magnets the ends would rise by 5.6 mm
+epoxy            strip 80 C: bends with 1423 Nmm, the magnets hold  177 Nmm: NOT FLAT; without magnets the ends would rise by 8.5 mm
+silicone 0.3 mm  strip 45 C: bends with   31 Nmm, the magnets hold  177 Nmm; without magnets the ends would rise by 0.5 mm
+silicone 0.3 mm  strip 60 C: bends with   50 Nmm, the magnets hold  177 Nmm; without magnets the ends would rise by 0.8 mm
+silicone 0.3 mm  strip 80 C: bends with   75 Nmm, the magnets hold  177 Nmm; without magnets the ends would rise by 1.2 mm
+silicone 0.6 mm  strip 45 C: bends with   16 Nmm, the magnets hold  177 Nmm; without magnets the ends would rise by 0.3 mm
+silicone 0.6 mm  strip 60 C: bends with   26 Nmm, the magnets hold  177 Nmm; without magnets the ends would rise by 0.4 mm
+silicone 0.6 mm  strip 80 C: bends with   39 Nmm, the magnets hold  177 Nmm; without magnets the ends would rise by 0.6 mm
+pull  25 N: shear 0.04 N/mm2; tension at the tip of the tongue 0.29 N/mm2 if the strip hangs free, next to nothing while it lies on a ledge or on the edge of a table
+pull  80 N: shear 0.12 N/mm2; tension at the tip of the tongue 0.93 N/mm2 if the strip hangs free, next to nothing while it lies on a ledge or on the edge of a table
+pull 100 N: shear 0.15 N/mm2; tension at the tip of the tongue 1.16 N/mm2 if the strip hangs free, next to nothing while it lies on a ledge or on the edge of a table
+a sheet of 285 g that hangs out level from its strip: 386 Nmm at the joint; tension at the front edge of the lip 0.26 N/mm2
+a sheet of 380 g that hangs out level from its strip: 514 Nmm at the joint; tension at the front edge of the lip 0.34 N/mm2

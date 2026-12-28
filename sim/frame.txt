@@ -1,0 +1,5 @@
+left side of the ladder, first foot, against the right side: 8.2 N/mm (without the braces 0.7, with softer plastic of 1200 N/mm2 6.4)
+pull 25 N: the right rail goes away from the gear by 2.9 mm without braces and lip, 2.6 with braces, 0.42 with both (teeth are 2.85 mm deep in each other; from about 1.0 on less than one pair carries)
+pull 45 N: the right rail goes away from the gear by 4.5 mm without braces and lip, 4.2 with braces, 0.43 with both (teeth are 2.85 mm deep in each other; from about 1.0 on less than one pair carries)
+pull 80 N: the right rail goes away from the gear by 7.3 mm without braces and lip, 6.6 with braces, 0.45 with both (teeth are 2.85 mm deep in each other; from about 1.0 on less than one pair carries)
+the teeth of the ladder pull unevenly by 1.0 mm at 80 N

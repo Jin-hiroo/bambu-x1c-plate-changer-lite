@@ -1,0 +1,8 @@
+two_changes      ok, 113 s, new plate at x -0.63 y -0.80 z -0.17 yaw -0.00 rear -0.15 | ok, 113 s, new plate at x -0.76 y -0.83 z -0.17 yaw -0.04 rear -0.15  (736 s)
+tower_rear       ok, 113 s, new plate at x -0.68 y -0.84 z -0.17 yaw -0.05 rear -0.15  (308 s)
+block            ok, 113 s, new plate at x -0.71 y -0.84 z -0.17 yaw -0.05 rear -0.15  (302 s)
+row              ok, 114 s, new plate at x -0.77 y -0.83 z -0.17 yaw -0.04 rear -0.15  (420 s)
+no_blank         stopped: plate change failed at the step "feed": no new plate arrived: no blank left, or the ladder has missed it  (145 s)
+strong_magnet    ok, 113 s, new plate at x -0.84 y -0.89 z -0.24 yaw -0.09 rear -0.21  (283 s)
+magnet_double    stopped: plate change failed at the step "out": the ladder did not reach "out": blocked  (130 s)
+0 of 7 not as expected

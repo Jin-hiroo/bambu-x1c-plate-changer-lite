@@ -1,0 +1,16 @@
+{
+ "printer": "192.168.0.50",
+ "serial": "00M00A000000000",
+ "code": "12345678",
+ "folder": "cache",
+ "board": "usb",
+ "heights": {"hold": 100, "clear": 175, "file": 173, "hang": 200, "lay": 216, "low": 245},
+ "reach": null,
+ "places": 3,
+ "max_grams": 500,
+ "max_height": 160,
+ "eyes": "person",
+ "ams": false,
+ "slots": [0],
+ "ffmpeg": "ffmpeg"
+}
