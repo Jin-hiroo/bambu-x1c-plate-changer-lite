@@ -1,10 +1,12 @@
+**Do not run the motor. Keep the changer's 12 V motor supply unplugged.** If the `out` switch fails, or the `in` switch sticks, this version can drive the gear into the solid end of the rail. A corrected version is being tested. Until it is here, please don't build or run this one.
+
 # Bambu Lab X1 Carbon plate changer, lite: a plate changer for the Bambu Lab X1 Carbon for under $100
 
 Prints one job after another: the finished plate goes out through the open door, a clean one comes in under it, and the next print starts only after switches **and** a second witness have confirmed both. The second witness is you, or the AI model Astra looking through the printer's own camera. **Somebody stays in the room in both cases:** running unattended is not released ([docs/OPERATION.md](docs/OPERATION.md)).
 
 ![overview](cad/out/img/overview.png)
 
-**Status (2026-12-25): the design is finished on paper and ready to print after a "go" of your own measurements. Two independent reviewers, Claude and Astra, both say so ([review/HISTORY.md](review/HISTORY.md)). It is checked by drawing checks, simulation and software tests. Nothing has been built or tried on a printer.** The largest open questions are whether the sizes of your printer are what the drawings expect, whether a plate that is laid down from above is accepted by the printer, and whether its firmware takes files and moves from the program. [docs/MEASURE.md](docs/MEASURE.md) answers all three with a luggage scale and one printed part, before you spend money.
+**Status (2027-01-01): on hold, see the warning above.** On 2026-12-25 two independent reviewers, Claude and Astra, called the design ready to print ([review/HISTORY.md](review/HISTORY.md)). That no longer holds: this fault was found later. The design was checked by drawing checks, simulation and software tests only. **Nothing has been built or tried on a printer.** The largest open questions are whether the sizes of your printer are what the drawings expect, whether a plate that is laid down from above is accepted by the printer, and whether its firmware takes files and moves from the program. [docs/MEASURE.md](docs/MEASURE.md) is how to answer all three with a luggage scale and one printed part, without the motor. Please wait with it too: its numbers belong to the version you build.
 
 | | |
 |---|---|
@@ -37,6 +39,8 @@ Only then the next print starts, and the printer's own marker check looks once m
 ![side](cad/out/img/side_peel.png)
 
 ## Where to go
+For reading only, until the corrected version is here.
+
 | | |
 |---|---|
 | [docs/MEASURE.md](docs/MEASURE.md) | first: sizes, peeling, landing, go or no-go |

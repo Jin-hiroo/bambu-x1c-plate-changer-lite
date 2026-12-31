@@ -1,3 +1,5 @@
+**Stop: please don't build or run this version. First read the warning at the top of the [README](../README.md).**
+
 # From the first push by hand to a row of jobs
 
 Do the steps in order. Each has to be passed as written before the next. **You stand beside the machine in all of them**, hands out whenever something is ordered to move, and in again only after the answer `ok` or, after an error, when `still` says AT REST ([OPERATION.md](OPERATION.md), "When it stops"), the plug of the printer and that of the 12 V supply within reach. Commands are given in `control/`, each begins with `python -m x1cqueue`; the text leaves that away.

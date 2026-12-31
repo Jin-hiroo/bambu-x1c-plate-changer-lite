@@ -1,3 +1,5 @@
+**Stop: please don't build or run this version. First read the warning at the top of the [README](../README.md).**
+
 # Build
 
 First [MEASURE.md](MEASURE.md), all four parts with "go", your numbers in `cad/params.py`, `python build.py`, `python check.py` with `unexpected clashes: 0`, `python match.py` (does every part of the assembly have a file, the right way round?) with `0` at the end. Tools: 2.5 mm hex key, small screwdriver, side cutters, caliper, set square, ruler, a straight edge of 280 mm, luggage scale, sandpaper 240. No soldering, no sawing.
